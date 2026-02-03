@@ -1,1 +1,4 @@
 a. Some pros are that Agile allows teams to quickly adapt to changing requirements, unlike rigid non-Agile methods and provides faster feedback and earlier delivery through frequent iterations. Some cons are that Agile can make timelines and final scope harder to predict compared to structured non-Agile approaches and that it requires strong communication and coordination, which can be challenging for some teams.
+
+b. The Scrum Master facilitates the Agile process and removes obstacles for the team, while the Product Owner defines priorities, manages the backlog, and represents customer needs.
+
